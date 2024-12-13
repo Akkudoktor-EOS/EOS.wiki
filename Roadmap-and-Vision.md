@@ -1,5 +1,3 @@
-# EOS Roadmap
-
 ## Vision
 
 * User Interface (GUI): Develop an intuitive and visually appealing interface to replace the current Node-RED setup.
