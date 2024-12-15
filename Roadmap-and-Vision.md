@@ -35,3 +35,4 @@ Questions:
 
 * improve optimization by reducing generations needed
 * fix pdf generation, parts of graphs do intersect
+* translate endpoints
