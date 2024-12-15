@@ -10,3 +10,17 @@
 ### Milestone 1.0.0
 
 tbd
+
+#### Config change TODOs
+
+* refactor ems into new class layout
+* optimize doesn't change global config state
+* load balancer fasthtml/fastapi
+* tests don't affect dev/user config
+* hardcoded pvforecast attributes
+* mypy works with pre-commit but still has a few issues on venv execution
+* float <-> int changes of individual
+* missing API documentation of all the new pydantic models (description fields), documentation/examples about usage
+
+Questions:
+* nested config for convenience (imho better readability)?
