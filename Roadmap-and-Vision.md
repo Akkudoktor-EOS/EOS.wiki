@@ -30,5 +30,8 @@ Questions:
 * translate German code to English
 1. inverter
 2. battery
+3. ems
+4. devices
+
 * improve optimization by reducing generations needed
 * fix pdf generation, parts of graphs do intersect
