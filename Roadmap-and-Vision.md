@@ -28,3 +28,7 @@ Questions:
 
 #### To-Do's unsorted
 * translate German code to English
+1. inverter
+2. battery
+* improve optimization by reducing generations needed
+* fix pdf generation, parts of graphs do intersect
