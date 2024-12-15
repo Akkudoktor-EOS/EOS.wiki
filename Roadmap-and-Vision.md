@@ -24,3 +24,7 @@ tbd
 
 Questions:
 * nested config for convenience (imho better readability)?
+
+
+#### To-Do's unsorted
+* translate German code to English
