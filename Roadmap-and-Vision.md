@@ -37,6 +37,7 @@ Questions:
 
 * improve optimization by reducing generations needed
 * fix pdf generation, parts of graphs do intersect
+* PDF from old run still accessible (maybe optimize returns id and that id can be taken for pdf endpoint or latest without id, last n ids or last n days are preserved)
 * translate endpoints
 * Tests:
   * all endpoint are tested for deployed server (docker-compose)
