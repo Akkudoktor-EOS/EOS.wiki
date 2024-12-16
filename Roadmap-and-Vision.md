@@ -66,3 +66,4 @@ Questions:
   * ev
   * batteries
   * household devices
+* Review contributions guide for new developers (where to start, setup, how to test, PR process)
