@@ -44,6 +44,10 @@ Questions:
 * Documented Workflow for HA(/OpenHab) integration + evcc
   * HA/OpenHab interface (e.g. MQTT)
 * Documentation about general system usage on README (not for development, forward to contributing.md)
+  * hardware requirements (pi)
+  * platforms specifics? (linux/windows/mac)
+  * setup guide with python package
+  * setup guide with docker image
 * Release process
   * PyPi Packaging
   * Dockerhub image
@@ -67,3 +71,4 @@ Questions:
   * batteries
   * household devices
 * Review contributions guide for new developers (where to start, setup, how to test, PR process)
+* Systems runs out-of-the-box without config changes (maybe in GUI setup wizard)
