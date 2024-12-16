@@ -70,5 +70,6 @@ Questions:
   * ev
   * batteries
   * household devices
+* All components optional (where applicable)
 * Review contributions guide for new developers (where to start, setup, how to test, PR process)
 * Systems runs out-of-the-box without config changes (maybe in GUI setup wizard)
