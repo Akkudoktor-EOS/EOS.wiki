@@ -9,7 +9,9 @@
 
 ### Milestone 1.0.0
 
-tbd
+* Stable /v1 API (backwards compatibility for future changes, or bump to /vN)
+
+### Milestone 0.1.0
 
 #### Config change TODOs
 
@@ -36,3 +38,30 @@ Questions:
 * improve optimization by reducing generations needed
 * fix pdf generation, parts of graphs do intersect
 * translate endpoints
+* Tests:
+  * all endpoint are tested for deployed server (docker-compose)
+* Documented Workflow for HA(/OpenHab) integration + evcc
+  * HA/OpenHab interface (e.g. MQTT)
+* Documentation about general system usage on README (not for development, forward to contributing.md)
+* Release process
+  * PyPi Packaging
+  * Dockerhub image
+* MR workflow required? (approvals who, how many, when to use feature branch, when to use main)
+* User management (access control, e.g. config change, prediction update, read-only etc.)
+  * Database
+* GUI
+  * Dashboard
+  * Update predictions
+  * Update optimization
+  * Update config
+  * Mobile support
+* Middleware (take inspiration from evcc)
+  * MQTT
+  * HA-Addon
+  * OpenHab-Addon
+* Extendable interface (documetation how to add new device with its own mutation/optimization into system)
+* Support for multiple devices
+  * pv/inverter
+  * ev
+  * batteries
+  * household devices
