@@ -37,6 +37,7 @@ Questions:
 
 * improve optimization by reducing generations needed
 * fix pdf generation, parts of graphs do intersect
+* PDF shows actual dates/time (x-axis)
 * PDF from old run still accessible (maybe optimize returns id and that id can be taken for pdf endpoint or latest without id, last n ids or last n days are preserved)
 * translate endpoints
 * Tests:
@@ -48,6 +49,7 @@ Questions:
   * platforms specifics? (linux/windows/mac)
   * setup guide with python package
   * setup guide with docker image
+* Swagger API-docs with examples, more detailed
 * Release process
   * PyPi Packaging
   * Dockerhub image
