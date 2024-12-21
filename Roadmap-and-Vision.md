@@ -51,6 +51,7 @@ Questions:
 * Release process
   * PyPi Packaging
   * Dockerhub image
+  * Publish documentation on ReadTheDocs
 * MR workflow required? (approvals who, how many, when to use feature branch, when to use main)
 * User management (access control, e.g. config change, prediction update, read-only etc.)
   * Database
@@ -64,7 +65,7 @@ Questions:
   * MQTT
   * HA-Addon
   * OpenHab-Addon
-* Extendable interface (documetation how to add new device with its own mutation/optimization into system)
+* Extendable interface (documentation how to add new device with its own mutation/optimization into system)
 * Support for multiple devices
   * pv/inverter
   * ev
