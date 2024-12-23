@@ -13,47 +13,60 @@
 
 ### Milestone 0.1.0
 
+First release packages, still half-ready API.
+
+* API 
+  * translate endpoints
+  * Prepare for stable API
+    * Support for multiple devices (API only)
+    * All components optional (where applicable) (API only)
+  * Drop unused endpoints
+* Documentation 
+  * Documented Workflow for HA(/OpenHab) integration + evcc
+  * Documentation about general system usage on README (not for development, forward to contributing.md)
+    * hardware requirements (pi)
+    * platforms specifics? (linux/windows/mac)
+    * setup guide with python package
+    * setup guide with docker image
+ * Swagger API-docs with examples, more detailed
+* CI/CD
+  * Release process
+    * PyPi Packaging
+    * Dockerhub image (PR #xxx)
+    * Publish documentation on ReadTheDocs
+* Others
+  * Get feature/config-overhaul merged
+  * Prepare for stable config
+    * nested config for convenience/readability (pydantic.SettingsModel)
+  
+
 #### Config change TODOs
 
 * refactor ems into new class layout
-* optimize doesn't change global config state
-* load balancer fasthtml/fastapi
-* tests don't affect dev/user config
+* optimize doesn't change global config state (PR #xxx)
+* load balancer fasthtml/fastapi (PR #xxx)
+* tests don't affect dev/user config (PR #xxx)
 * hardcoded pvforecast attributes
 * mypy works with pre-commit but still has a few issues on venv execution
 * float <-> int changes of individual
 * missing API documentation of all the new pydantic models (description fields), documentation/examples about usage
-
-Questions:
-* nested config for convenience (imho better readability)?
+* Review contributions guide for new developers (where to start, setup, how to test, PR process)
 
 
 #### To-Do's unsorted
 * translate German code to English
-1. inverter
-2. battery
-3. ems
+1. inverter (done #xxx)
+2. battery (done #xxx)
+3. ems (partially #xxx)
 4. devices
 
-* improve optimization by reducing generations needed
-* fix pdf generation, parts of graphs do intersect
+* improve optimization by reducing generations needed (partially #xxx)
+* fix pdf generation, parts of graphs do intersect (done #xxx)
 * PDF shows actual dates/time (x-axis)
 * PDF from old run still accessible (maybe optimize returns id and that id can be taken for pdf endpoint or latest without id, last n ids or last n days are preserved)
-* translate endpoints
 * Tests:
   * all endpoint are tested for deployed server (docker-compose)
-* Documented Workflow for HA(/OpenHab) integration + evcc
-  * HA/OpenHab interface (e.g. MQTT)
-* Documentation about general system usage on README (not for development, forward to contributing.md)
-  * hardware requirements (pi)
-  * platforms specifics? (linux/windows/mac)
-  * setup guide with python package
-  * setup guide with docker image
-* Swagger API-docs with examples, more detailed
-* Release process
-  * PyPi Packaging
-  * Dockerhub image
-  * Publish documentation on ReadTheDocs
+* HA/OpenHab interface (e.g. MQTT)
 * MR workflow required? (approvals who, how many, when to use feature branch, when to use main)
 * User management (access control, e.g. config change, prediction update, read-only etc.)
   * Database
@@ -74,6 +87,5 @@ Questions:
   * batteries
   * household devices
 * All components optional (where applicable)
-* Review contributions guide for new developers (where to start, setup, how to test, PR process)
 * Systems runs out-of-the-box without config changes (maybe in GUI setup wizard)
 * stochastic optimization (encounter variance) 
