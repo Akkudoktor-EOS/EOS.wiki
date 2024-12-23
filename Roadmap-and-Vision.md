@@ -28,7 +28,7 @@ First release packages, almost stable API, user + dev documentation.
     * platforms specifics? (linux/windows/mac)
     * setup guide with python package
     * setup guide with docker image
- * Swagger API-docs with examples, more detailed
+  * Swagger API-docs with examples, more detailed
 * CI/CD
   * Release process
     * PyPi Packaging
