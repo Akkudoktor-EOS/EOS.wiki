@@ -29,6 +29,7 @@ First release packages, almost stable API, user + dev documentation.
     * setup guide with python package
     * setup guide with docker image
   * Swagger API-docs with examples, more detailed
+  * Review contributions guide for new developers (where to start, setup, how to test, PR process)
 * CI/CD
   * Release process
     * PyPi Packaging
@@ -50,8 +51,6 @@ First release packages, almost stable API, user + dev documentation.
 * mypy works with pre-commit but still has a few issues on venv execution
 * float <-> int changes of individual
 * missing API documentation of all the new pydantic models (description fields), documentation/examples about usage
-* Review contributions guide for new developers (where to start, setup, how to test, PR process)
-
 
 #### To-Do's unsorted
 * translate German code to English
