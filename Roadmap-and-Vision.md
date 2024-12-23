@@ -13,7 +13,7 @@
 
 ### Milestone 0.1.0
 
-First release packages, still half-ready API.
+First release packages, almost stable API, user + dev documentation.
 
 * API 
   * translate endpoints
@@ -55,11 +55,10 @@ First release packages, still half-ready API.
 
 #### To-Do's unsorted
 * translate German code to English
-1. inverter (done #xxx)
-2. battery (done #xxx)
-3. ems (partially #xxx)
-4. devices
-
+  1. inverter (done #xxx)
+  2. battery (done #xxx)
+  3. ems (partially #xxx)
+  4. devices
 * improve optimization by reducing generations needed (partially #xxx)
 * fix pdf generation, parts of graphs do intersect (done #xxx)
 * PDF shows actual dates/time (x-axis)
