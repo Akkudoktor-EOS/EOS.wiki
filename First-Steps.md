@@ -1,5 +1,3 @@
-# First Steps
-
 ## 1. Install  and start Server (Readme)
 ## 2. API Calls can be found under: http://IP:8503/docs
 ## 3. Define REST Inputs, here one Example in NodeRed:
