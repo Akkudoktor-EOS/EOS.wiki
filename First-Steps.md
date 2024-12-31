@@ -52,5 +52,5 @@ This is the path with the config file. Open this File!
 
 ## 4.2 Prediction Providers
 (optional) Use our Prediction Providers for PV Forecast, Load Forecast. List of your activated prediction Providers: http://IP:8503/v1/prediction/keys
-## 4.3 Option 1: Activate needed Predictions directly
-## 4.3 Option 2: Use REST API
+### 4.2.1 Option 1: Activate needed Predictions directly
+### 4.2.2 Option 2: Use REST API
