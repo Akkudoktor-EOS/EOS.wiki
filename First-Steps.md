@@ -43,8 +43,11 @@ msg.payload = {
 ## 4.1 Old Config / First Config
 If you have a old config EOS.config.json rename it to EOS.config.old
 Start the Server
-You will get a default config from http://IP:8503/v1/config
-Save that to EOS.config.json
+Open http://IP:8503/v1/config
+Find  "config_file_path": "C:\\Users\\drbac\\AppData\\Local\\net.akkudoktor.eos\\net.akkudoktor.eos\\EOS.config.json"
+This is the path with the config file. Open this File!
+
+
 
 
 ## 4.2 Prediction Providers
