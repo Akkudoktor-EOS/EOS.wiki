@@ -40,8 +40,13 @@ msg.payload = {
         : [0, 0]
 };
 # 4. CONFIG
-## 4.1 Delete old Config
+## 4.1 Old Config / First Config
 If you have a old config EOS.config.json rename it to EOS.config.old
+Start the Server
+You will get a default config from http://IP:8503/v1/config
+Save that to EOS.config.json
+
+
 ## 4.2 Prediction Providers
 (optional) Use our Prediction Providers for PV Forecast, Load Forecast. List of your activated prediction Providers: http://IP:8503/v1/prediction/keys
 ## 4.3 Activate needed Predictions
