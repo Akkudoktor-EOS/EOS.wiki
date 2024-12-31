@@ -1,6 +1,9 @@
-# 1. Install  and start Server (Readme)
-# 2. API Calls can be found under: http://IP:8503/docs
-# 3. Define REST Inputs, here one Example in NodeRed:
+# First Steps
+
+## 1. Install  and start Server (Readme)
+## 2. API Calls can be found under: http://IP:8503/docs
+## 3. Define REST Inputs, here one Example in NodeRed:
+```javascript
 msg.payload = {
     ems: {
         pv_prognose_wh: (context.data.pv_forecast || []).map(value => parseInt(value) || 0),
@@ -39,18 +42,19 @@ msg.payload = {
         ? context.data.start_solution
         : [0, 0]
 };
-# 4. CONFIG
-## 4.1 Old Config / First Config
-If you have a old config EOS.config.json rename it to EOS.config.old
-Start the Server
-Open http://IP:8503/v1/config
-Find  "config_file_path": "C:\\Users\\drbac\\AppData\\Local\\net.akkudoktor.eos\\net.akkudoktor.eos\\EOS.config.json"
-This is the path with the config file. Open this File!
+```
+## 4. CONFIG
+### 4.1 Old Config / First Config
+1. If you have a old config `EOS.config.json` rename it to `EOS.config.old`
+2. Start the Server
+3. Open http://IP:8503/v1/config
+4. Find  "config_file_path": `C:\\Users\\drbac\\AppData\\Local\\net.akkudoktor.eos\\net.akkudoktor.eos\\EOS.config.json`
+5. This is the path with the config file. Open this File!
 
 
 
 
-## 4.2 Prediction Providers
+### 4.2 Prediction Providers
 (optional) Use our Prediction Providers for PV Forecast, Load Forecast. List of your activated prediction Providers: http://IP:8503/v1/prediction/keys
-### 4.2.1 Option 1: Activate needed Predictions directly
-### 4.2.2 Option 2: Use REST API
+#### 4.2.1 Option 1: Activate needed Predictions directly
+#### 4.2.2 Option 2: Use REST API
