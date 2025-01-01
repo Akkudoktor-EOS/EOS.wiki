@@ -55,4 +55,12 @@ msg.payload = {
 ### 4.2 Prediction Providers
 (optional) Use our Prediction Providers for PV Forecast, Load Forecast. List of your activated prediction Providers: http://IP:8503/v1/prediction/keys
 #### 4.2.1 Option 1: Activate needed Predictions directly
+For Example: Electricty Price with our API:
+  "elecprice_charges_kwh": 22.05,
+  "elecprice_provider": "ElecPriceAkkudoktor",
+Reload the server and test:
+ http://IP:8503/v1/prediction/list?key=elecprice_marketprice_wh
+You can also list all available predicttion keys:
+http://IP:8503/v1/prediction/keys
+
 #### 4.2.2 Option 2: Use REST API
