@@ -59,8 +59,8 @@ First release packages, almost stable API, user + dev documentation.
   3. ems (partially #xxx)
   4. devices
 * improve optimization by reducing generations needed (partially #xxx)
-* fix pdf generation, parts of graphs do intersect (done #xxx)
-* PDF shows actual dates/time (x-axis)
+* fix pdf generation, parts of graphs do intersect (done #267)
+* PDF shows actual dates/time (x-axis) (done #364)
 * PDF from old run still accessible (maybe optimize returns id and that id can be taken for pdf endpoint or latest without id, last n ids or last n days are preserved)
 * Tests:
   * all endpoint are tested for deployed server (docker-compose)
