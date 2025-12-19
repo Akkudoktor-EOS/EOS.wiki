@@ -41,11 +41,21 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
   * Ensuring the car is charged in time??
   * Can this be integrated into everyday family life??
 
-* **Alexander??**
+* **Alexander**
 
-  * Doing laundry at the optimal time?? (Acceptance factor)
-
+  * House self-sufficiency with dynamic tariffs
+    * Automatic battery charing of three individual batteries
+    * Charging from the grid at the optimal time
+    * Highest possible self-sufficiency with the lowest possible grid costs
+  * Hot Water
+    * Surplus heating of hot water, reducing cost of "Fernwärme"
+  * EV Charging
+    * Surplus charging
+    * Battery booster charging
+    * Lowest cost grid charging
+  * Using Home Appliances at the optimal time
     * Notification vs. hard switching
+    * Planning e.g. 3x Washing Machine + 3x Tumble Dryer at the same day
 
 
 ### Notes and supporting content
