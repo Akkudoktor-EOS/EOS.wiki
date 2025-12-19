@@ -9,6 +9,7 @@ Common applications include optimizing consumption under dynamic electricity tar
 EOS stands out through its genetic algorithm, enabling optimization of any behavior that can be simulated—without the limitations of linear or convex models. Non-linear battery degradation, grid-stress signals, comfort models, or heat pumps with non-linear COP fields can be used directly, without artificial simplification. This makes EOS highly modular and flexible, allowing new components or physical models to be added and immediately included in the optimization.
 
 # Talk
+
 ## What is EOS (history and basics)
 
 * Idea by **Andreas Schmitz** https://www.youtube.com/watch?v=sHtv0JCxAYk
@@ -20,6 +21,7 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
   * based on measurement data provided by the user
   * based on forecasts automatically generated or retrieved by EOS
 
+### Notes and supporting content
 ---
 
 ## What Users Do with EOS (User Stories)
