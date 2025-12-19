@@ -47,6 +47,9 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
 
     * Notification vs. hard switching
 
+
+### Notes and supporting content
+
 ---
 
 ## What's Special
@@ -65,6 +68,8 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
 
 * **S2 Instructions** for resource control
 
+
+### Notes and supporting content
 ---
 
 ## What May Come
@@ -72,6 +77,8 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
 * Multi-purpose optimization (price + revenue + CO₂ + wear)
 * Battery-friendly charging and discharging (goal: maintain ~50% state of charge over long periods)??
 
+
+### Notes and supporting content
 ---
 
 ## Get Involved
@@ -81,6 +88,8 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
 * DockerHub
 * Akkudoktor.net
 
+
+### Notes and supporting content
 ---
 
 **Q&A:**
