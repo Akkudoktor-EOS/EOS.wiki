@@ -57,6 +57,24 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
     * Notification vs. hard switching
     * Planning e.g. 3x Washing Machine + 3x Tumble Dryer at the same day
 
+* **Markus**
+  My home has a wood pellets based burner with a 700l buffer and a 4.5 kW three phase heating rod, a 9.3 kW (peak) PV system with a DC connected 10.2 kWh net capacity battery and two EV's. I'm using Home Assistant to control the battery discharge, the three phases of the heating rod and my wallbox.
+During the summer months (March till October) the PV system uusally provides enough power for the whole house, so that only a small amount of electricity is needed from the grid and the wood pellets burner can be kept powered off. For the rest of the months the EOS system helps in reducing the grid costs by shifting the power usage to the time when the electricity price is low. I'm using atm. Tibber as an electricity provider as i can use their Pulse Bridge to get dynamic prices while I'm still waiting on my Smart Meter Gateway.
+One Home Assistant automation called every 30 seconds handles the distribution of the surplus energy to the heating rod and the wallbox. The rest of the energy goes into the battery. The phases of the heating rod can be controlled via three individual Shelly 1 PM and the (go-e) wallbox can be controlled via MQTT between 6 and 16A with a single or three phases. 
+The surplus energy is calculated by using the consumption from the electricity meter of the PV system and subtracting the consumption of the two devices to control (heating rod, wallbox). This value is then filtered to smooth it and passed into the automation, which decides according to the temperatures in the buffer, the SOC of the potentially connected EV and the SOC of the PV battery, where the power should be distributed to (e.g. the PV battery should not reach 100% already in the morning, but as late as possible).
+Another automation optimizes grid costs via the EOS system is called every 30 min. It uses the energy prices from the Tibber and the EPEX spot integration, the electricity consumption from the same weekday day last week and the PV forecast from the Open-Meteo Solar Forecast integration. The optimization result is then used to control discharging the PV battery and charging a potentially connected EV from the grid to its target SOC. As the optimization is always running until midnight of the next day, the plan always tries to reach the target SOC until that time at the latest.
+All these automations can be overridden manually via Home Assistant helper entities if there is a more urgent need.  
+
+  * House self-sufficiency with dynamic tariffs
+    * Control battery discharge
+    * Charging the DC coupled battery from the grid is not possible due to the used inverter
+    * Lowest possible grid costs
+  * Hot Water
+    * Surplus heating of hot water, reducing usage and theerefore CO2 prodction
+  * EV Charging
+    * Surplus charging
+    * Lowest cost grid charging
+
 
 ### Notes and supporting content
 
