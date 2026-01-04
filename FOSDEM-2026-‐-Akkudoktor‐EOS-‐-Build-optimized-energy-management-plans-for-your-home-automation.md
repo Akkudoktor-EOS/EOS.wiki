@@ -73,7 +73,7 @@ All these automations can be overridden manually via Home Assistant helper entit
 The following picture shows a typical forecast result for a winter day:
 <img width="1000" height="400" alt="Forecast 2026-01-03 213339_Elroq" src="https://github.com/user-attachments/assets/7442c15a-17a8-439d-936e-54a0a19b5af1" />
 
-  * Bars show the electricity price
+  * The bars show the total price for 1 kWh 
   * The fat blue lines in the bottom shows when discharging the PV battery is allowed
   * The purple line shows the consumption/prediction of the home without the devices that can be controlled, so without heating rod, wallbox, dishwasher, washing machine and dryer
   * The grey line shows the SOC/prediction for the PV battery
