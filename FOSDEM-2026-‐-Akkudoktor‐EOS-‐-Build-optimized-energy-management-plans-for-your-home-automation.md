@@ -44,7 +44,7 @@ EOS stands out through its genetic algorithm, enabling optimization of any behav
 * **Alexander**
 
   * House self-sufficiency with dynamic tariffs
-    * Automatic battery charing of three individual batteries
+    * Automatic battery charging of three individual batteries
     * Charging from the grid at the optimal time
     * Highest possible self-sufficiency with the lowest possible grid costs
   * Hot Water
